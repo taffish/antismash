@@ -8,6 +8,13 @@ antiSMASH annotates genomic regions and produces a browsable report.
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**antiSMASH 8.0.4** is the standalone Linux amd64 distribution. Select `antismash` after the TAFFISH launcher for the local command-line program.
+
+- The required databases are already in `/local/databases`. The separate `download-antismash-databases` utility uses the network.
+- Bundled helpers include `prodigal` for gene prediction and `diamond`, `hmmscan`, `hmmsearch`, `blastp` and `makeblastdb` for searches and database preparation.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
