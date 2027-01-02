@@ -2,9 +2,14 @@
 
 antiSMASH annotates genomic regions and produces a browsable report.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+antiSMASH is developed by the [antiSMASH project](https://antismash.secondarymetabolites.org/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `antismash` · `8.0.4-r2` · [Upstream](https://antismash.secondarymetabolites.org/) · [TAFFISH Hub](https://taffish.github.io/en/apps/antismash/8.0.4-r2/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `antismash` · `8.0.4-r2`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/antismash/8.0.4-r2/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/antismash) and [GHCR](https://github.com/taffish/antismash/pkgs/container/antismash).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
